@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ComposeArticle</string>
+
+    <string name="title">Jetpack Compose tutorial</string>
+
+    <string name="para1">
+        Jetpack Compose is a modern toolkit for building native Android UI.
+        Compose simplifies and accelerates UI development on Android.
+    </string>
+
+    <string name="para2">
+        In this tutorial, you build a simple UI component with declarative functions.
+        You call Compose functions to say what elements you want.
+    </string>
+
+</resources>
